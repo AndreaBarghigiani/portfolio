@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "skills": {
+    "memory-capture": {
+      "source": "basicmachines-co/basic-memory",
+      "ref": "v1.0.0",
+      "sourceType": "github",
+      "skillPath": "skills/memory-capture/SKILL.md",
+      "computedHash": "a6067aa582e37a6d5d7e4f802eedf3aca34c72208e3854d64cae8c3c45860f84"
+    },
+    "memory-continue": {
+      "source": "basicmachines-co/basic-memory",
+      "ref": "v1.0.0",
+      "sourceType": "github",
+      "skillPath": "skills/memory-continue/SKILL.md",
+      "computedHash": "348845bbbeefaa542bb94aa42ad1f2a92d1ab6924d8443b0414c27b516470b93"
+    },
+    "memory-notes": {
+      "source": "basicmachines-co/basic-memory",
+      "ref": "v1.0.0",
+      "sourceType": "github",
+      "skillPath": "skills/memory-notes/SKILL.md",
+      "computedHash": "ac71755f840c52edcce0bed74e7d68f855a36383b3c3ed87358677fbd5c997b2"
+    },
+    "memory-schema": {
+      "source": "basicmachines-co/basic-memory",
+      "ref": "v1.0.0",
+      "sourceType": "github",
+      "skillPath": "skills/memory-schema/SKILL.md",
+      "computedHash": "01d3c8dd2777b5eac3c0cd27284f22e65520e1ea99e38ca783844b1bc807f08e"
+    }
+  }
+}

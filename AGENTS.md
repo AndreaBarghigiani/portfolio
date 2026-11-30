@@ -60,7 +60,7 @@ concurrently.
 <!-- agent-workflows:memory:start -->
 ## Development memory
 
-Read `.agents/memory/config.md` before using Basic Memory in this checkout.
+Save project decisions, findings, and handoffs to Basic Memory. Read `.agents/memory/config.md` before saving. If Basic Memory is unavailable, report the note as unsaved in the handoff and do not fall back to client-native memory.
 <!-- agent-workflows:memory:end -->
 
 <!-- agent-workflows:reference-only:start -->
@@ -71,6 +71,5 @@ into `.agents/skills`. Discovery depends on this pointer existing. Read
 their instructions at the pinned revision; the library's
 `docs/skill-distribution.md` defines the distribution policy.
 
-- dev-remote-inspection: `.agent-workflows/.agents/skills/dev-remote-inspection/SKILL.md`
 - tailscale-web-dev: `.agent-workflows/.agents/skills/tailscale-web-dev/SKILL.md`
 <!-- agent-workflows:reference-only:end -->
